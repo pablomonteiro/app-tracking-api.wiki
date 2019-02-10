@@ -73,3 +73,11 @@ Como os **middleware** do Express são criados para se comunicar entre si, eles 
 ### EJS (Embedded JavaScript)
 Assim como o Express, o EJS não vem por padrão no NodeJS. Com isso, é preciso importá-lo para poder utilizar.
 
+Com o EJS, é possível incluir o código HTML em um arquivo separado e passar os valores a serem exibidos através de parâmetros.
+
+O envio desses dados podem ser realizados através do seguinte comando:
+
+```res.render("arquivo.ejs", {foo: req.params.foo});```: envio do parâmetro *foo* para o arquivo *arquivo.ejs*;
+
+
+```<p> Exibindo parâmetro passado: <%= foo %> </p>```: conteúdo HTML com a marcação que irá receber a informação do parâmetro passado;
